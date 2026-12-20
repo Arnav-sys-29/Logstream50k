@@ -3,7 +3,7 @@
 **Script Wars 2026 · Task 04 (`logstream-50k`)**  
 Pure Vanilla HTML5, CSS3, and ES6+ JavaScript virtualized browser log inspector capable of rendering **50,000 initial server logs** plus **25 live streaming logs per second** smoothly while strictly guaranteeing `document.querySelectorAll('.log-row').length <= 60` at all times.
 
-> **Live Demo:** Enable GitHub Pages (`Settings → Pages → Deploy from branch: main / (root)`) for `https://arnav-sys-29.github.io/Logstream50k/`, or import this repository into Vercel.
+> **Live Demo:**  https://arnav-sys-29.github.io/Logstream50k/
 
 ---
 
